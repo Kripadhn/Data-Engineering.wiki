@@ -29,8 +29,9 @@
 
 **Use Cases: **
 
+![Reference Data Inputs- Use Cases](https://user-images.githubusercontent.com/51108253/167453482-71bfc1cb-57b8-4119-8a12-cb7bd463dd04.png)
 
-![Reference Data Inputs](https://user-images.githubusercontent.com/51108253/167452168-d812bc57-17a3-442b-bfd5-f505c9e93ebb.png)
+
 
 **## New Stream Analytics Job**
 
