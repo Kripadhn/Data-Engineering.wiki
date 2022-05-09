@@ -6,7 +6,7 @@
 
 
 
-1. 
+**## 1. Azure Stream Analytics Stream Data Input**
 
-![image](https://user-images.githubusercontent.com/51108253/167444151-39005dc6-513c-45dc-b2ba-b0fa89d972f2.png)
+ ![image](https://user-images.githubusercontent.com/51108253/167444151-39005dc6-513c-45dc-b2ba-b0fa89d972f2.png)
 
