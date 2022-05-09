@@ -6,7 +6,7 @@
 
 
 
-**## 1. Azure Stream Analytics Stream Data Input**
+## ** 1. Azure Stream Analytics Stream Data Input**
 
  ![image](https://user-images.githubusercontent.com/51108253/167444151-39005dc6-513c-45dc-b2ba-b0fa89d972f2.png)
 
@@ -22,7 +22,7 @@
 ![Data Stream Inputs-Use Cases](https://user-images.githubusercontent.com/51108253/167446860-87c37b87-2c97-4965-afd5-fb8da3e0e970.png)
 
 
-**Reference Data inputs:**
+## ** 2. Reference Data inputs:**
 
 
 ![Reference Data Inputs](https://user-images.githubusercontent.com/51108253/167447413-c84c34c8-5396-4ddf-a768-f1237a1063d1.png)
@@ -37,3 +37,14 @@
 
 ![New Stream Analytics Job](https://user-images.githubusercontent.com/51108253/167452630-39569760-da80-4c10-9fdf-067219837c1e.png)
 
+
+## ** 3. Demo Sending Events to Azure Event Hubs in .NET:**
+
+* Create Event Hub instance
+* Create Credential ( for client application to connect to Event Hub Namespace and send events to it)
+* Under settings -> Shared Access policies -> Add Policy -> Check send and listen -> Click on TemperatureData named policy 
+* From application -> Get Microsoft.Azure.EventHubs standard client library from Nuget Installed tab
+* Paste Connection string with EndPoint and SharedKey to application ConnectionString variables
+
+
+## ** 3. Demo Event hubs input for Azure Stream Analytics:**
